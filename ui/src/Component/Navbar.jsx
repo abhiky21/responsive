@@ -9,17 +9,17 @@ export default function Navbar() {
   return (
     <div>
       <div className="border-2 border-red-700"></div>
-      <div className="flex flex-row items-end justify-between px-2 sm:mx-6 md:mx-10">
+      <div className="flex flex-row items-end justify-between px-2 ">
         <div className="relative top [20px] md:top-[0px] ">
           <img
-            className="max-w-60 sm:max-w-70 md:max-w-80"
+            className="max-w-40 sm:max-w-50 md:max-w-60 p-2"
             src={logo}
             alt="Jeevandhara Charitable"
           />
         </div>
-        <div className="flex flex-col relative top-[-4px] sm:top-[-20px] md:top-[-30px]">
+        <div className="flex flex-col relative top-[-10px] sm:top-[-10px] md:top-[-10px]">
           <div className="sm:flex hidden sm:flex-row gap-2 border-b border-gray-300 pb-1 ">
-            <p className="text-[8px] sm:text-[10px] md:text-sm text-gray-700">
+            <p className="text-[7px] sm:text-[9px] md:text-sm text-gray-700">
               Call us on +91 44 28414949 or mail us to email123@gmail.com |{" "}
             </p>
             <img
@@ -41,7 +41,7 @@ export default function Navbar() {
           <div className="flex gap-4 sm:gap-6 md:gap-10 py-1">
             <NavLink
               className={({ isActive }) =>
-                `${isActive ? "text-red-600" : "text-black"} font-bold text-[6px] sm:text-[10px] md:text-lg`
+                `${isActive ? "text-red-600" : "text-black"} font-bold text-[8px] sm:text-[10px] md:text-sm lg:text-lg`
               }
               to="/"
             >
@@ -49,7 +49,7 @@ export default function Navbar() {
             </NavLink>
             <NavLink
               className={({ isActive }) =>
-                `${isActive ? "text-red-600" : "text-black"} font-bold text-[6px] sm:text-[10px] md:text-lg`
+                `${isActive ? "text-red-600" : "text-black"} font-bold text-[8px] sm:text-[10px] md:text-sm lg:text-lg`
               }
               to="/photo"
             >
@@ -57,7 +57,7 @@ export default function Navbar() {
             </NavLink>
             <NavLink
               className={({ isActive }) =>
-                `${isActive ? "text-red-600" : "text-black"} font-bold text-[6px] sm:text-[10px] md:text-lg`
+                `${isActive ? "text-red-600" : "text-black"} font-bold text-[8px] sm:text-[10px] md:text-sm lg:text-lg`
               }
               to="/about"
             >
@@ -65,7 +65,7 @@ export default function Navbar() {
             </NavLink>
             <NavLink
               className={({ isActive }) =>
-                `${isActive ? "text-red-600" : "text-black"} font-bold text-[6px] sm:text-[10px] md:text-lg`
+                `${isActive ? "text-red-600" : "text-black"} font-bold text-[8px] sm:text-[10px] md:text-sm lg:text-lg`
               }
               to="/joinus"
             >
@@ -73,7 +73,7 @@ export default function Navbar() {
             </NavLink>
             <NavLink
               className={({ isActive }) =>
-                `${isActive ? "text-red-600" : "text-black"} font-bold text-[6px] sm:text-[10px] md:text-lg`
+                `${isActive ? "text-red-600" : "text-black"} font-bold text-[8px] sm:text-[10px] md:text-sm lg:text-lg`
               }
               to="/contact"
             >
