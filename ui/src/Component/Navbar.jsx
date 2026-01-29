@@ -2,7 +2,7 @@ import React from "react";
 import facebook from "../assets/facebook-icon.png";
 import ytube from "../assets/youtube-icon.png";
 import twitter from "../assets/twitter-icon.png";
-import logo from "../assets/logo-png.png";
+import logo from "../assets/jeewanDhara.png";
 import { Link, NavLink } from "react-router-dom";
 
 export default function Navbar() {
@@ -10,14 +10,14 @@ export default function Navbar() {
     <div>
       <div className="border-2 border-red-700"></div>
       <div className="flex flex-row items-end justify-between px-2 sm:mx-6 md:mx-10">
-        <div className="relative top-[-10px] md:top-[-20px] ">
+        <div className="relative top [20px] md:top-[0px] ">
           <img
-            className="max-w-20 sm:max-w-30 md:max-w-40"
+            className="max-w-60 sm:max-w-70 md:max-w-80"
             src={logo}
             alt="Jeevandhara Charitable"
           />
         </div>
-        <div className="flex flex-col relative top-[-8px] sm:top-[-20px] md:top-[-60px]">
+        <div className="flex flex-col relative top-[-4px] sm:top-[-20px] md:top-[-30px]">
           <div className="sm:flex hidden sm:flex-row gap-2 border-b border-gray-300 pb-1 ">
             <p className="text-[8px] sm:text-[10px] md:text-sm text-gray-700">
               Call us on +91 44 28414949 or mail us to email123@gmail.com |{" "}
